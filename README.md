@@ -45,7 +45,7 @@ Tiny_gpt/
 └── input.txt  (download separately)
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 **1. Clone the repository**
 
